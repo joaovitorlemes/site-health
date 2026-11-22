@@ -1,0 +1,19 @@
+🩺 Saude dos sites - 22/11/2026
+
+🟡 lojapromobug.com.br - 200 em 1.2s - SSL 64d
+   • 1 pagina(s) sem meta description
+   • 14 pagina(s) sem og:image
+🟢 destinosdeviagens.com.br - 200 em 1.0s - SSL 62d
+   ℹ️ Site SPA (React): HTML sem links, links internos nao verificados
+   ℹ️ 50 paginas com o mesmo <title> no HTML inicial
+🟡 lemestock.com.br - 200 em 1.4s - SSL 67d
+   • 45 pagina(s) sem meta description
+   • 16 pagina(s) sem og:image
+   • 2 link(s) interno(s) quebrado(s) (404)
+🟡 concursosabertoshoje.com.br - 200 em 1.7s - SSL 68d
+   • Sitemap nao encontrado
+   ℹ️ Site SPA (React): HTML sem links, links internos nao verificados
+🟡 ragnarokservers.com.br - 200 em 3.7s - SSL 37d
+   • Home lenta: 3.7s
+
+Total: 🟢 1  🟡 4  🔴 0
